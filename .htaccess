@@ -1,0 +1,6 @@
+# Block direct access to directories
+Options -Indexes
+
+# Block direct access to php and js folders
+RewriteEngine On
+RewriteRule ^(php|js)/ - [F,L]
